@@ -8,6 +8,7 @@
   <a href="https://caibaoct.com"><img src="https://img.shields.io/badge/Live_App-caibaoct.com-0F4C81" alt="Live Website" /></a>
   <a href="https://registry.modelcontextprotocol.io"><img src="https://img.shields.io/badge/Official_MCP_Registry-com.caibaoct%2Fashare--ct-0284C7" alt="Official MCP Registry" /></a>
   <a href="https://www.npmjs.com/package/caibaoct-mcp"><img src="https://img.shields.io/npm/v/caibaoct-mcp?label=npm%20caibaoct-mcp&color=0EA5E9" alt="npm caibaoct-mcp" /></a>
+  <a href="https://pypi.org/project/caibaoct/"><img src="https://img.shields.io/pypi/v/caibaoct?label=PyPI%20caibaoct&color=0D9488" alt="PyPI caibaoct" /></a>
   <a href="https://www.npmjs.com/package/dsh-caibaoct"><img src="https://img.shields.io/npm/v/dsh-caibaoct?label=npm%20dsh-caibaoct&color=0284C7" alt="npm dsh-caibaoct" /></a>
   <a href="https://github.com/walkinginw/caibaoct/releases"><img src="https://img.shields.io/badge/Pre--Earnings_Vault-%230001_%E2%86%92_%230002_SHA--256-D97706" alt="SHA-256 Electronic Seals" /></a>
 </p>
@@ -34,8 +35,9 @@ npx skills add walkinginw/caibaoct
 gemini extensions install https://github.com/walkinginw/caibaoct
 dsh plugin --profile web add dsh-caibaoct
 
-# 3) Python uvx MCP Bridge & Quant Candidate Pool Negative Filter (Zero third-party dependencies)
-uvx --from git+https://github.com/walkinginw/caibaoct caibaoct filter 600519 002594 601899
+# 3) Official PyPI Package & Python uvx MCP Bridge (Zero third-party dependencies)
+pip install caibaoct
+uvx --from caibaoct caibaoct filter 600519 002594 601899
 ```
 
 ```python
